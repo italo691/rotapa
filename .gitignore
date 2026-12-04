@@ -1,0 +1,29 @@
+# Dependências e arquivos gerados
+node_modules
+node_modules/
+.expo/
+dist/
+coverage/
+*.tsbuildinfo
+expo-env.d.ts
+
+# Configuração local e registros
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+
+# Saídas e credenciais de build
+android/
+ios/
+*.apk
+*.aab
+*.keystore
+*.jks
+*.p12
+credentials.json
+
+# Dados exportados e backups locais
+*.rotapa

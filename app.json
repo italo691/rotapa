@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "rotaPA",
+    "slug": "rotapa-guia-completo",
+    "version": "2.0.1",
+    "scheme": "rotapaguia",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "@react-native-community/datetimepicker",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Permita ao RotaPA selecionar uma foto de capa para o passeio.",
+          "cameraPermission": "Permita ao RotaPA fotografar a paisagem para a capa do passeio.",
+          "microphonePermission": false
+        }
+      ],
+      "expo-system-ui",
+      "./plugins/withLightOnly.cjs"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "android": {
+      "package": "com.rotapa.guia",
+      "userInterfaceStyle": "light",
+      "backgroundColor": "#FFFFFF",
+      "versionCode": 3,
+      "icon": "./assets/rotapa-icon.png"
+    },
+    "ios": {
+      "bundleIdentifier": "com.rotapa.guia",
+      "supportsTablet": true,
+      "userInterfaceStyle": "light",
+      "backgroundColor": "#FFFFFF"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "backgroundColor": "#FFFFFF",
+    "icon": "./assets/rotapa-icon.png"
+  }
+}
